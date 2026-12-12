@@ -5,6 +5,7 @@ import { analyze } from "@/lib/analyze-core.mjs";
 import providers from "@/config/providers.json";
 import rules from "@/config/rules.json";
 import { buildReport } from "@/lib/report";
+import logo from "./icon.png";
 
 type Provider = "aws" | "azure";
 type Rule = { action: string; days: number; expireDays?: number };
@@ -287,21 +288,13 @@ export default function Home() {
         <div className="relative mx-auto max-w-5xl px-6">
           <nav className="flex items-center justify-between py-5">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-linear-to-br from-blue-600 to-emerald-500 text-white shadow">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="h-5 w-5"
-                >
-                  <ellipse cx="12" cy="5" rx="8" ry="3" />
-                  <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
-                  <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6" />
-                </svg>
-              </span>
+              <img
+                src={logo.src}
+                alt=""
+                width={36}
+                height={36}
+                className="h-9 w-9 rounded-lg shadow dark:ring-1 dark:ring-white/15"
+              />
               <span className="font-semibold tracking-tight">Optimico</span>
             </div>
             <div className="flex items-center gap-4">
